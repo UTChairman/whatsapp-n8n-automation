@@ -2,6 +2,8 @@
 
 A complete WhatsApp automation system for order processing using n8n workflows, Node.js, and WhatsApp Business API.
 
+**Author:** Umar Tanvir · Release notes: [CHANGELOG.md](CHANGELOG.md) (current **v2.2.0**).
+
 ## 🚀 Features
 
 - **WhatsApp Integration**: Full WhatsApp Business API integration
@@ -15,7 +17,7 @@ A complete WhatsApp automation system for order processing using n8n workflows, 
 
 ## 📋 Prerequisites
 
-- Node.js 16+ installed
+- Node.js 18+ installed (see `engines` in `package.json`)
 - WhatsApp Business API access
 - Facebook Developer Account
 - n8n installed globally
